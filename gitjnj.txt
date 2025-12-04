@@ -1,0 +1,76 @@
+<DOCTYPE html>
+<html>
+<head>
+<title>PSEUDO</title>
+<style>
+.bg{
+background-image: url("box.jpg");
+background-size: cover;
+background-repeat: no-repeat;
+padding:40px;
+margin:50px;
+}
+::selection{
+color:blue;
+background-color:red;
+}
+::marker{
+color:black;
+}
+h1{
+text-align:center;
+font-size:40px;
+}
+h1::first-letter{
+color:red;
+font-size:60px;
+}
+p::first-letter{
+color:red;
+font-size:40px;
+}
+p{
+font-size:20px;
+text-align;justify;
+color:black;
+font-style:Times New Roman;
+}
+.order::before{
+content:"👉";
+color:blue;
+}
+.order::after{
+content:"✔️";
+color;green;
+}
+a:hover{
+background-color:grey;
+color:darkred;
+}
+footer{
+color:orange;
+}
+p::first-line{
+color:purple;
+font-size:20px;
+}
+</style>
+</head>
+<body class="bg">
+<h1>THE CRICKET</h1>
+<p>Cricket is a popular bat-and-ball team sport played by two teams of eleven players, originating in England and now popular worldwide, particularly in Commonwealth nations. The objective is for one team to score runs while the other team bowls and fields to restrict the scoring and dismiss the batsmen. The game is played on a large field with a 22-yard pitch in the middle, where a bowler delivers the ball to a batsman, and the team with the most runs wins. </p>
+<div style="text-align: center;">
+<img src="C:\Users\roman\OneDrive\Pictures\Screenshots\14.png" alt="CRICKET" height="200" width="200">
+</div>
+<ul>
+<li class="order">BATSMAN</li>
+<li class="order">BOWLER</li>
+<li class="order">CAPTAIN</li>
+</ul>
+<footer>
+<a href="#about">HOME</a>|
+<a href="#about">RETURN</a>|
+<a href="#about">NEXT</a>
+</footer>
+</body>
+</html>
